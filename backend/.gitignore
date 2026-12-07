@@ -1,0 +1,34 @@
+# Env / secrets
+.env
+.env.*
+!.env.example
+cookies.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Databases
+*.sqlite3
+db.sqlite3
+
+# Django generated
+staticfiles/
+media/
+*.log
+
+# Stray download folders
+instagram_videos/
+youtube_videos/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
